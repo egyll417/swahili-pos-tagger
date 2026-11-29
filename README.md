@@ -98,7 +98,7 @@ Test set, 5 seeds, mean ± std. Macro F1 excludes tag `X` (support 1). DET has o
 | Perceptron — lexical (full) | 0.9019 ± 0.0008 | 0.8074 ± 0.0020 |
 | Character BiLSTM | 0.8926 ± 0.0027 | 0.7898 ± 0.0076 |
 
-(All perceptron rows use the averaged perceptron; numbers are from `output/results.json`, verified independently by `verify_results.py`.)
+(All perceptron rows use the averaged perceptron; numbers are from `output/results.json`, verified independently by `verify_results.py`. This table reports 5-seed means, while `verify_results.py` checks the seed-1 run, so the numbers it prints differ from these by a few thousandths.)
 
 ## Data
 
